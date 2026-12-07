@@ -1,0 +1,3 @@
+PEMASUKAN|500000|2026-12-07|Lainnya|Uang dari orang tua
+PEMASUKAN|2000000|2026-12-05|Uang Saku|uang tf dari ortu
+PENGELUARAN|300000|2026-12-06|Hiburan|nonton bioskop
